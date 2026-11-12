@@ -1,19 +1,19 @@
 class ShowdarSkills < Formula
   desc "Software engineering lifecycle skills for coding agents"
   homepage "https://github.com/caongocquy/showdar-skills"
-  version "0.18.0"
+  version "0.18.1"
   license "MIT"
 
   depends_on macos: :sequoia
 
   on_arm do
-    url "https://github.com/caongocquy/showdar-skills/releases/download/v0.18.0/showdar-skills-darwin-arm64.tar.gz"
-    sha256 "5b7b701113712048b4db8ed6d49b7473b1f69170f81a6369287f7a982b82f1f2"
+    url "https://github.com/caongocquy/showdar-skills/releases/download/v0.18.1/showdar-skills-darwin-arm64.tar.gz"
+    sha256 "9e85969b3a80cc3c1f8446d1548007d45e307bbe37b9079801b8e7d1c4f1713a"
   end
 
   on_intel do
-    url "https://github.com/caongocquy/showdar-skills/releases/download/v0.18.0/showdar-skills-darwin-x64.tar.gz"
-    sha256 "31e8947503ab51448c8df6214f7e4909612be4840d5fdcedb54842dc42d36387"
+    url "https://github.com/caongocquy/showdar-skills/releases/download/v0.18.1/showdar-skills-darwin-x64.tar.gz"
+    sha256 "311b50f674efaeb1c20560af8016bfefc628980ab10f3b1509f24f1e8f40cfa1"
   end
 
   def install
