@@ -1,19 +1,19 @@
 class ShowdarRouter < Formula
   desc "Web dashboard and AI routing gateway"
   homepage "https://github.com/caongocquy/showdar-router"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   depends_on macos: :sequoia
 
   on_arm do
-    url "https://github.com/caongocquy/showdar-router/releases/download/v0.8.1/showdar-router-darwin-arm64.tar.gz"
-    sha256 "1ee01ba6df43e5f085489d9e7d5c9fdd8a5d21c111a840a702d61bb1fb8e025a"
+    url "https://github.com/caongocquy/showdar-router/releases/download/v0.8.2/showdar-router-darwin-arm64.tar.gz"
+    sha256 "54ef5755c8326584ec7c7bb1c32cd02a1658e628dd5f76fa2b42255b89645a5d"
   end
 
   on_intel do
-    url "https://github.com/caongocquy/showdar-router/releases/download/v0.8.1/showdar-router-darwin-x64.tar.gz"
-    sha256 "365881b8e5966a9cd44c3b0958e443d42ff68d6697a01e55234faf4614a2e40d"
+    url "https://github.com/caongocquy/showdar-router/releases/download/v0.8.2/showdar-router-darwin-x64.tar.gz"
+    sha256 "e9f65e654cbd7008333acab56d2beff6940da3e602b1f5aebcdbc4849fdca1ec"
   end
 
   def install
