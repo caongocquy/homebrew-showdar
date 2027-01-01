@@ -1,19 +1,19 @@
 class CodeAtlas < Formula
   desc "Local-first code intelligence engine with optional AI"
   homepage "https://github.com/caongocquy/code-atlas"
-  version "1.10.1"
+  version "1.11.0"
   license "ISC"
 
   depends_on macos: :sequoia
 
   on_arm do
-    url "https://github.com/caongocquy/code-atlas/releases/download/v1.10.1/code-atlas-darwin-arm64.tar.gz"
-    sha256 "248d9b6d45383947d3f9ac79d1349f078104b8e51e568789c5c6d93da10931ef"
+    url "https://github.com/caongocquy/code-atlas/releases/download/v1.11.0/code-atlas-darwin-arm64.tar.gz"
+    sha256 "54c55ca71f5196bcf289b185bd43577842f787574ac8540aed17723974cc98fb"
   end
 
   on_intel do
-    url "https://github.com/caongocquy/code-atlas/releases/download/v1.10.1/code-atlas-darwin-x64.tar.gz"
-    sha256 "245fb5cbb889a27e3844bf7d7f59d622e52dcb281c4ecba00d57a045ab96f334"
+    url "https://github.com/caongocquy/code-atlas/releases/download/v1.11.0/code-atlas-darwin-x64.tar.gz"
+    sha256 "18697de7ef98e74c7a9df75ca11b42ca2c5702d5577118bda66713e60508b71e"
   end
 
   def install
